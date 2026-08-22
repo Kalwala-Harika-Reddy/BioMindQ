@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BioMindQ | AI Biomedical Research Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">
+            <span>🧬</span> BioMindQ
+        </div>
+
+        <nav>
+    <a href="#home">Home</a>
+    <a href="#problem">Problem</a>
+    <a href="#features">Features</a>
+    <a href="#how">How It Works</a>
+    <a href="#demo">Demo</a>
+</nav>
+
+<div class="auth-buttons">
+    <button class="login-button" onclick="openAuth('login')">
+        Sign In
+    </button>
+
+    <button class="signup-button" onclick="openAuth('signup')">
+        Sign Up
+    </button>
+</div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <div class="badge">
+                AI × Biomedical Research
+            </div>
+
+            <h1>
+                Turn Biomedical Data
+                <span>Into Research Insights</span>
+            </h1>
+
+            <p>
+                BioMindQ is an AI-powered biomedical research assistant
+                that helps researchers explore diseases, compounds,
+                research papers and biomedical data faster.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#demo" class="primary-button">
+                    Explore BioMindQ →
+                </a>
+
+                <a href="#how" class="secondary-button">
+                    How It Works
+                </a>
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>Research</strong>
+                    <small>Focused AI</small>
+                </div>
+
+                <div>
+                    <strong>Evidence</strong>
+                    <small>Backed Answers</small>
+                </div>
+
+                <div>
+                    <strong>Sources</strong>
+                    <small>Traceable Data</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- AI CHAT CARD -->
+
+        <div class="ai-card">
+
+            <div class="ai-header">
+                <div class="ai-icon">🧬</div>
+
+                <div>
+                    <strong>BioMindQ Assistant</strong>
+                    <small>Biomedical Research AI</small>
+                </div>
+
+                <div class="online"></div>
+            </div>
+
+
+            <div class="question">
+                What compounds are associated with Alzheimer's disease?
+            </div>
+
+
+            <div class="thinking">
+                <span></span>
+                Analyzing biomedical data...
+            </div>
+
+
+            <div class="result-card">
+
+                <div class="result-title">
+                    Research Analysis
+                </div>
+
+                <div class="result-row">
+                    <span>🔬 Relevant studies</span>
+                    <strong>12</strong>
+                </div>
+
+                <div class="result-row">
+                    <span>🧪 Compounds identified</span>
+                    <strong>5</strong>
+                </div>
+
+                <div class="result-row">
+                    <span>📚 Sources</span>
+                    <strong>PubMed</strong>
+                </div>
+
+                <div class="confidence">
+                    ✓ High confidence
+                </div>
+
+            </div>
+
+
+            <div class="source-tags">
+                <span>PubMed</span>
+                <span>ChEMBL</span>
+                <span>DrugBank</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROBLEM -->
+
+    <section class="section" id="problem">
+
+        <div class="section-heading">
+
+            <span>THE PROBLEM</span>
+
+            <h2>
+                Biomedical Research Is
+                <span>Drowning in Data</span>
+            </h2>
+
+            <p>
+                Researchers face an overwhelming amount of scientific
+                information spread across papers, databases and clinical
+                research.
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">📚</div>
+
+                <h3>Too Much Information</h3>
+
+                <p>
+                    Millions of research papers and biomedical records
+                    make manual research slow and difficult.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">🔗</div>
+
+                <h3>Disconnected Data</h3>
+
+                <p>
+                    Relationships between diseases, compounds, targets
+                    and research are difficult to connect.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">⏳</div>
+
+                <h3>Slow Discovery</h3>
+
+                <p>
+                    Researchers spend valuable time searching and
+                    analyzing information before finding useful insights.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MORE THAN CHATBOT -->
+
+    <section class="dark-section">
+
+        <div class="section-heading">
+
+            <span>WHY BIOMINDQ?</span>
+
+            <h2>
+                More Than Just a
+                <span>Chatbot</span>
+            </h2>
+
+        </div>
+
+
+        <div class="trust-grid">
+
+            <div class="trust-card">
+                <div>🎯</div>
+                <h3>Grounded Answers</h3>
+
+                <p>
+                    Answers are designed to use retrieved biomedical
+                    information instead of relying only on model memory.
+                </p>
+            </div>
+
+
+            <div class="trust-card">
+                <div>🧬</div>
+                <h3>Structured Data</h3>
+
+                <p>
+                    Work with compounds, molecules, targets,
+                    interactions and other structured information.
+                </p>
+            </div>
+
+
+            <div class="trust-card">
+                <div>⚠️</div>
+                <h3>Visible Uncertainty</h3>
+
+                <p>
+                    When evidence is incomplete, BioMindQ can communicate
+                    uncertainty instead of presenting guesses as facts.
+                </p>
+            </div>
+
+
+            <div class="trust-card">
+                <div>🔎</div>
+                <h3>Traceable Sources</h3>
+
+                <p>
+                    Research claims can be connected back to their
+                    underlying papers or biomedical data.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+
+    <section class="section" id="how">
+
+        <div class="section-heading">
+
+            <span>HOW IT WORKS</span>
+
+            <h2>
+                From Question to
+                <span>Research Insight</span>
+            </h2>
+
+        </div>
+
+
+        <div class="steps">
+
+            <div class="step">
+
+                <div class="step-number">01</div>
+
+                <h3>Ask</h3>
+
+                <p>
+                    The researcher enters a biomedical question.
+                </p>
+
+            </div>
+
+
+            <div class="arrow">→</div>
+
+
+            <div class="step">
+
+                <div class="step-number">02</div>
+
+                <h3>Retrieve</h3>
+
+                <p>
+                    Relevant biomedical information is retrieved.
+                </p>
+
+            </div>
+
+
+            <div class="arrow">→</div>
+
+
+            <div class="step">
+
+                <div class="step-number">03</div>
+
+                <h3>Analyze</h3>
+
+                <p>
+                    AI connects information across diseases,
+                    compounds and research.
+                </p>
+
+            </div>
+
+
+            <div class="arrow">→</div>
+
+
+            <div class="step">
+
+                <div class="step-number">04</div>
+
+                <h3>Answer</h3>
+
+                <p>
+                    The researcher receives an evidence-aware answer.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="section" id="features">
+
+        <div class="section-heading">
+
+            <span>CAPABILITIES</span>
+
+            <h2>
+                Built for
+                <span>Biomedical Research</span>
+            </h2>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <span>🔬</span>
+                <h3>Biomedical Q&A</h3>
+                <p>
+                    Ask questions about diseases, compounds,
+                    drugs and biomedical research.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <span>💊</span>
+                <h3>Compound Lookup</h3>
+                <p>
+                    Explore known properties and relationships
+                    for biomedical compounds.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <span>🧫</span>
+                <h3>Disease Research</h3>
+                <p>
+                    Explore biomedical information related
+                    to a selected disease.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <span>📄</span>
+                <h3>Research Summaries</h3>
+                <p>
+                    Summarize relevant research papers and
+                    identify important findings.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <span>🔗</span>
+                <h3>Evidence & Citations</h3>
+                <p>
+                    Connect important claims to their
+                    underlying research sources.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <span>🧬</span>
+                <h3>Molecule Insights</h3>
+                <p>
+                    Visualize molecular structures and
+                    important properties.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DEMO -->
+
+    <section class="demo-section" id="demo">
+
+        <div class="demo-heading">
+
+            <span>INTERACTIVE DEMO</span>
+
+            <h2>
+                Ask
+                <span>BioMindQ</span>
+            </h2>
+
+            <p>
+                Explore how a biomedical research question
+                could be analyzed using evidence-backed data.
+            </p>
+
+        </div>
+
+
+        <div class="demo-box">
+
+            <div class="demo-input">
+
+                <input
+                    id="questionInput"
+                    type="text"
+                    value="What compounds are associated with Alzheimer's disease?"
+                >
+
+                <button onclick="analyzeQuestion()">
+                    Analyze Research →
+                </button>
+
+            </div>
+
+
+            <div id="demoResult" class="demo-result">
+
+                <div class="demo-result-header">
+                    <span>🧬 BioMindQ Analysis</span>
+                    <span class="status">Demo Result</span>
+                </div>
+
+
+                <h3>Research Overview</h3>
+
+                <p>
+                    BioMindQ identifies relevant biomedical information
+                    and connects disease, compound and research data.
+                </p>
+
+
+                <div class="demo-data">
+
+                    <div>
+                        <small>Relevant Studies</small>
+                        <strong>12</strong>
+                    </div>
+
+                    <div>
+                        <small>Compounds</small>
+                        <strong>5</strong>
+                    </div>
+
+                    <div>
+                        <small>Confidence</small>
+                        <strong>High</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="sources">
+
+                    <strong>Sources</strong>
+
+                    <div>
+                        <span>PubMed</span>
+                        <span>ChEMBL</span>
+                        <span>DrugBank</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DATA SOURCES -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <span>DATA ECOSYSTEM</span>
+
+            <h2>
+                Connected to
+                <span>Biomedical Data</span>
+            </h2>
+
+            <p>
+                BioMindQ is designed to work with publicly available
+                biomedical datasets and APIs.
+            </p>
+
+        </div>
+
+
+        <div class="data-grid">
+
+            <div class="data-card">
+                <strong>PubMed</strong>
+                <p>Biomedical literature and research abstracts</p>
+            </div>
+
+
+            <div class="data-card">
+                <strong>ChEMBL</strong>
+                <p>Compound and bioactivity information</p>
+            </div>
+
+
+            <div class="data-card">
+                <strong>DrugBank</strong>
+                <p>Drug and interaction information</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BONUS FEATURES -->
+
+    <section class="dark-section">
+
+        <div class="section-heading">
+
+            <span>ADVANCED CAPABILITIES</span>
+
+            <h2>
+                Beyond
+                <span>Search</span>
+            </h2>
+
+        </div>
+
+
+        <div class="bonus-grid">
+
+            <div>
+                🧬
+                <h3>Molecular Visualization</h3>
+                <p>Explore molecular structures and properties.</p>
+            </div>
+
+
+            <div>
+                🤝
+                <h3>Drug–Target Prediction</h3>
+                <p>Suggest possible drug-target relationships.</p>
+            </div>
+
+
+            <div>
+                📄
+                <h3>Research Summarization</h3>
+                <p>Summarize research related to a disease or compound.</p>
+            </div>
+
+
+            <div>
+                🔗
+                <h3>Clickable Citations</h3>
+                <p>Trace claims back to their source.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DISCLAIMER -->
+
+    <section class="disclaimer">
+
+        <div class="warning">⚠️</div>
+
+        <div>
+
+            <h3>Research Tool — Not Medical Advice</h3>
+
+            <p>
+                BioMindQ is designed for biomedical research and
+                informational purposes only. It is not intended to
+                diagnose, treat, prevent or provide medical advice
+                for patients.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            🧬 BioMindQ
+        </div>
+
+        <p>
+            Connecting biomedical data to accelerate research.
+        </p>
+
+        <small>
+            Built for SPEC Industry Hack 2026
+        </small>
+
+    </footer>
+
+<!-- AUTH MODAL -->
+<div id="authModal" class="auth-modal">
+
+    <div class="auth-box">
+
+        <button class="close-auth" onclick="closeAuth()">×</button>
+
+        <!-- SIGN IN -->
+        <div id="loginForm" class="auth-form">
+
+            <div class="auth-icon">🧬</div>
+
+            <h2>Welcome Back</h2>
+
+            <p>Sign in to continue to BioMindQ</p>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Email address"
+            >
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Password"
+            >
+
+            <button class="auth-submit" onclick="loginUser()">
+                Sign In
+            </button>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <button onclick="showSignup()">Sign Up</button>
+            </p>
+
+        </div>
+
+
+        <!-- SIGN UP -->
+        <div id="signupForm" class="auth-form">
+
+            <div class="auth-icon">🧬</div>
+
+            <h2>Create Account</h2>
+
+            <p>Join BioMindQ and explore biomedical research</p>
+
+            <input
+                type="text"
+                id="signupName"
+                placeholder="Full name"
+            >
+
+            <input
+                type="email"
+                id="signupEmail"
+                placeholder="Email address"
+            >
+
+            <input
+                type="password"
+                id="signupPassword"
+                placeholder="Create password"
+            >
+
+            <input
+                type="password"
+                id="signupConfirmPassword"
+                placeholder="Confirm password"
+            >
+
+            <button class="auth-submit" onclick="signupUser()">
+                Create Account
+            </button>
+
+            <p class="auth-switch">
+                Already have an account?
+                <button onclick="showLogin()">Sign In</button>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
